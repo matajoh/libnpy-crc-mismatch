@@ -17,8 +17,7 @@ namespace
 
         try
         {
-            std::shared_ptr<std::ifstream> input_path_stream = std::make_shared<std::ifstream>(input_path);
-            npy::inpzstream npz_stream(input_path_stream);
+            npy::npzfilereader npz_stream(input_path);
 
             for (auto &filename : npz_stream.keys())
             {

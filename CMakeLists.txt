@@ -5,7 +5,7 @@ include(FetchContent)
 FetchContent_Declare(
   libnpy
   GIT_REPOSITORY https://github.com/matajoh/libnpy
-  GIT_TAG        v1.5.3
+  GIT_TAG        15bb2b66228d01ce47e2039bf39a4b4feca1a4bb
 )
 
 

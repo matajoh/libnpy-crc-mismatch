@@ -3,3 +3,4 @@ out
 .env
 build
 *.npz
+.vscode
